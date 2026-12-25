@@ -1,0 +1,110 @@
+### sel 16
+Downloading to /root/.cache/kagglehub/datasets/saurabhbadole/zomato-delivery-operations-analytics-dataset/1.archive...
+
+### sel 16
+100%|██████████| 1.43M/1.43M [00:00<00:00, 29.9MB/s]
+### sel 16
+Extracting files...
+Sumber data: Kaggle (kagglehub) | File: /root/.cache/kagglehub/datasets/saurabhbadole/zomato-delivery-operations-analytics-dataset/versions/1/Zomato Dataset.csv
+
+### sel 16
+
+
+### sel 16
+Ukuran data mentah: (45584, 20)
+
+### sel 17
+Tanggal notebook dijalankan (data dimuat): 2026-12-16
+Jenis tugas: classification | ukuran data mentah: (45584, 20)
+
+### sel 18
+Baris mentah 45584 -> setelah pembersihan 45584 (duplikat dibuang: 0; target kosong/tidak valid dibuang: 0)
+Koordinat/jarak tidak valid dijadikan kosong (bukan dihapus), jumlah baris dengan jarak_km kosong: 3640
+Bentuk data:
+  train: X (36467, 17) y (36467,) | test: X (9117, 17) y (9117,)
+  periode train: 11-02-2022 s.d. 29-03-2022
+  periode test : 29-03-2022 s.d. 06-04-2022
+Pemeriksaan: target dan kolom ID tidak ada di fitur; split kronologis valid.
+Catatan: pesanan pada tanggal batas bisa jatuh di kedua partisi karena split dilakukan per baris.
+
+### sel 20
+Ukuran data mentah: (45584, 20) | arti satu baris: satu pesanan | duplikasi penuh pada data mentah: 0
+
+### sel 20
+Setelah pembersihan deterministik: 45584 baris (duplikat dibuang 0; target tidak valid dibuang 0).
+
+### sel 20
+Durasi (menit): median 26, persentil 75 = 32 (ambang label lambat); rentang 10-54.
+
+### sel 20
+Korelasi mutlak fitur numerik dengan label (indikasi awal kebocoran bila > 0,9):
+
+### sel 20
+Kelompok: road_traffic_density
+
+### sel 20
+Kelompok: city
+
+### sel 20
+Kelompok: type_of_vehicle
+
+### sel 23
+Pengembangan: (36467, 17) | Test terkunci: (9117, 17)
+
+### sel 28
+Ringkasan data: baris mentah 45584 -> setelah pembersihan 45584 | nilai kosong pada fitur latih: 24545 (diimputasi di dalam pipeline)
+Target tidak ada di fitur: True | ID tidak ada di fitur: True
+
+### sel 29
+Fitur numerik: ['delivery_person_age', 'delivery_person_ratings', 'restaurant_latitude', 'restaurant_longitude', 'delivery_location_latitude', 'delivery_location_longitude', 'jarak_km', 'vehicle_condition', 'multiple_deliveries', 'pickup_hour', 'order_day_of_week']
+Fitur ordinal: ['road_traffic_density']
+Fitur nominal: ['weather_conditions', 'type_of_order', 'type_of_vehicle', 'festival', 'city']
+Jumlah kolom setelah preprocessing (contoh 1000 baris pertama): 26
+
+### sel 34
+Skor PR-AUC per lipatan (validasi berbasis waktu pada data pengembangan):
+
+### sel 34
+Ringkasan: mean dan sd (ddof=1) lintas 5 lipatan:
+
+### sel 34
+Terbaik menurut mean PR-AUC: gradient_boosting (0.9052); SE = 0.0073; dalam 1 SE: ['gradient_boosting']; DIPILIH (paling sederhana): gradient_boosting
+
+### sel 40
+Model dituning: gradient_boosting | kandidat: 8 | fit: 8 x 5 lipatan + 1 refit = 41 | waktu: 47.5 detik
+
+### sel 40
+best_params_: {'model__learning_rate': 0.05, 'model__max_depth': None, 'model__min_samples_leaf': 20} | best CV PR-AUC: 0.9077
+PR-AUC CV sebelum tuning 0.9052 -> sesudah 0.9077 (selisih +0.0025); sd antar-lipatan terbaik 0.0131
+
+### sel 46
+Threshold operasional T* = 0.695 (persentil ke-80 skor out-of-fold; kapasitas tindak lanjut 20% adalah asumsi).
+
+### sel 47
+Laporan klasifikasi pada T*:
+              precision    recall  f1-score   support
+
+           0      0.920     0.969     0.944      6872
+           1      0.886     0.743     0.808      2245
+
+    accuracy                          0.913      9117
+   macro avg      0.903     0.856     0.876      9117
+weighted avg      0.912     0.913     0.910      9117
+
+Partisi dinilai: TEST (9117 pesanan, 2022-03-29 s.d. 2022-04-06); model dilatih ulang pada seluruh data pengembangan oleh GridSearchCV (refit).
+
+### sel 58
+Tabel 1 (validasi 5 lipatan, data pengembangan):
+
+### sel 58
+Tabel 2 (test dikunci; baris atas = model, baris bawah = per threshold):
+
+### sel 58
+Gambar siap artikel: ['gambar_1_validasi_per_lipatan.png', 'gambar_2_test_pr_dan_confusion.png']
+
+### sel 61
+Artefak tersimpan di: /content/artefak_p14
+['README.md', 'analisis_kesalahan.csv', 'gambar', 'hasil_cv_per_lipatan.csv', 'hasil_test.csv', 'model_card.md', 'pemetaan_bukti_artikel.csv', 'protokol_beku.json', 'requirements.txt', 'ringkasan_cv.csv', 'tabel_artikel_1_validasi.csv', 'tabel_artikel_2_test.csv', 'test_per_threshold.csv', 'tuning_top5.csv', 'versions.json']
+
+### sel 64
+Jumlah kata kesimpulan: 323 (target 250-400)

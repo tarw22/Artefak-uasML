@@ -1,0 +1,11 @@
+kolom,nilai,n,prevalensi_lambat,ditandai_%,recall,precision,rata2_skor
+road_traffic_density,,124,0.218,6.452,0.222,0.75,0.209
+weather_conditions,,124,0.218,6.452,0.222,0.75,0.209
+road_traffic_density,High,870,0.228,12.069,0.419,0.79,0.23
+multiple_deliveries,,197,0.127,10.66,0.6,0.714,0.147
+multiple_deliveries,0.0,2813,0.151,11.091,0.636,0.869,0.156
+city,Urban,1964,0.15,11.456,0.677,0.884,0.154
+road_traffic_density,Medium,2084,0.25,20.489,0.683,0.831,0.262
+weather_conditions,Sandstorms,1502,0.214,16.511,0.683,0.887,0.209
+multiple_deliveries,1.0,5634,0.236,19.116,0.69,0.851,0.242
+weather_conditions,Windy,1543,0.23,18.211,0.696,0.879,0.228

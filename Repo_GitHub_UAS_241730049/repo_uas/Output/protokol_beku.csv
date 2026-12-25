@@ -1,0 +1,10 @@
+kunci,nilai
+python,3.13.18
+numpy,2.4.6
+pandas,2.2.3
+sklearn,1.6.1
+matplotlib,3.10.0
+seed,42
+sumber_data,Kaggle: saurabhbadole/zomato-delivery-operations-analytics-dataset (dimuat otomatis dengan kagglehub; cadangan Hugging Face)
+tanggal_akses_data,2026-12-16
+aturan_split,"Urut kronologis menurut tanggal pesanan; 80% awal = pengembangan, 20% akhir = test dikunci; validasi = TimeSeriesSplit(5) pada pengembangan"

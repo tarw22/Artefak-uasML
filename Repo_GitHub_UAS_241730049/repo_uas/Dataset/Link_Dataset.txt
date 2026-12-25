@@ -1,0 +1,5 @@
+Zomato Delivery Operations Analytics Dataset
+Penulis dataset : Saurabh Badole
+Sumber resmi    : https://www.kaggle.com/datasets/saurabhbadole/zomato-delivery-operations-analytics-dataset
+Pengenal Kaggle : saurabhbadole/zomato-delivery-operations-analytics-dataset
+Lisensi         : [PERIKSA di halaman dataset sebelum dikumpulkan, lalu tulis di sini]

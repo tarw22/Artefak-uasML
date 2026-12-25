@@ -1,0 +1,7 @@
+Model,PR_AUC,ROC_AUC,Brier,Threshold,keterangan,dilabeli_lambat_%,recall,precision,specificity,F1
+gradient_boosting (tuned),0.9225,0.9724,0.0569,-,,,,,,
+baseline (prevalensi),0.2462,0.5,0.1856,-,,,,,,
+,,,,,"0,3",28.913,0.909,0.774,0.913,0.836
+,,,,,"0,5",24.569,0.838,0.84,0.948,0.839
+,,,,,"0,7",20.467,0.739,0.889,0.97,0.807
+,,,,,T* (kapasitas 20%),20.643,0.743,0.886,0.969,0.808

@@ -1,0 +1,6 @@
+params,PR_AUC_mean,PR_AUC_sd,PR_AUC_latih,fit_s,rank_test_score
+"{'model__learning_rate': 0.05, 'model__max_depth': None, 'model__min_samples_leaf': 20}",0.9077,0.0131,0.9554,1.0369,1
+"{'model__learning_rate': 0.05, 'model__max_depth': None, 'model__min_samples_leaf': 50}",0.9076,0.0121,0.9522,1.2225,2
+"{'model__learning_rate': 0.1, 'model__max_depth': None, 'model__min_samples_leaf': 20}",0.9052,0.0163,0.9769,0.959,3
+"{'model__learning_rate': 0.1, 'model__max_depth': None, 'model__min_samples_leaf': 50}",0.9047,0.0154,0.9745,1.0234,4
+"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__min_samples_leaf': 20}",0.8944,0.0104,0.9156,0.5745,5

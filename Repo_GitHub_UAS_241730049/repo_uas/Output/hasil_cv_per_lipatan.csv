@@ -1,0 +1,6 @@
+model,lipatan_1,lipatan_2,lipatan_3,lipatan_4,lipatan_5
+baseline,0.2417,0.2556,0.2564,0.2519,0.2322
+logistic_regression,0.7895,0.7937,0.7915,0.7992,0.788
+decision_tree,0.7804,0.7861,0.7504,0.7655,0.7526
+gradient_boosting,0.8936,0.8843,0.9124,0.9255,0.9099
+mlp,0.8481,0.854,0.8748,0.8707,0.875

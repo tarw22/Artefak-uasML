@@ -1,0 +1,9 @@
+klaim_bagian_artikel,bukti_notebook,tabel_gambar_metrik,partisi_fold,catatan_keterbatasan
+Abstrak/Hasil: model terbaik dan seleksi,Sel validasi 5 lipatan,cv_table; model terpilih = gradient_boosting,"TimeSeriesSplit 5 lipatan, data pengembangan",Lima lipatan tumpang tindih; SE optimistis
+Hasil: perbandingan dengan baseline,Tabel per-lipatan dan ringkasan,PR-AUC baseline 0.248 vs gradient_boosting 0.9052,5 lipatan,Baseline = prevalensi
+Hasil: stabilitas,cv_table (PR_AUC_sd) dan grafik per lipatan,sd 0.0163,5 lipatan,Sebagian variasi karena prevalensi/ukuran latih lipatan
+Hasil: tuning,"GridSearchCV, top-5","8 kandidat, 41 fit, 47.5 s; best CV 0.9077",5 lipatan,"Ruang kecil, satu model"
+Hasil: evaluasi final,Tabel test dan confusion matrix,"PR-AUC 0.9225, ROC-AUC 0.9724, recall@T* 0.743",Test dikunci (20% akhir),"Satu periode, dipakai satu kali"
+Pembahasan: kesalahan dan kelompok,analisis_kesalahan,5 temuan,Test (diagnosis saja),Dugaan penyebab belum diuji
+Etika dan batas penggunaan,Model card,Bagian batas dan larangan penggunaan,-,Lisensi data perlu diverifikasi
+Metode: preprocessing dan leakage,Bagian 6-7 dan audit,"Pipeline: imputasi, encoding, scaling di dalam Pipeline",Setiap lipatan,-
